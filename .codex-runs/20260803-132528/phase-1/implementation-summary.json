@@ -1,0 +1,43 @@
+{
+  "phase": 1,
+  "title": "修复验收正确性",
+  "repair_rounds": 1,
+  "agents": [
+    {
+      "role": "evidence-integrity",
+      "instance": "/root/evidence_integrity",
+      "display_instance": "Newton",
+      "scope": "原始报告、manifest、账本指纹、历史证据与provenance",
+      "result": "passed_after_fixture_correction"
+    },
+    {
+      "role": "quality-routing",
+      "instance": "/root/quality_routing",
+      "scope": "内容质量爬坡、机会持久化及accept/reject/rollback统一路由",
+      "result": "passed"
+    },
+    {
+      "role": "opportunity-contract",
+      "instance": "/root/opportunity_contract",
+      "scope": "claim契约v2、真实机会与语义一致性",
+      "result": "passed"
+    }
+  ],
+  "changed_files": [
+    "references/contracts.md",
+    "references/orchestration.md",
+    "references/review-rubric.md",
+    "scripts/loop_short_story/evidence.py",
+    "scripts/loop_short_story/integrity.py",
+    "scripts/loop_short_story/model.py",
+    "scripts/loop_short_story/workflow.py",
+    "scripts/self_test.py",
+    "scripts/test_opportunity_contract.py",
+    "scripts/test_quality_routing.py"
+  ],
+  "compatibility": {
+    "project_schema": 3,
+    "claim_contract_version": 2,
+    "legacy_behavior": "旧审稿报告没有manifest或claim_contract_version=2时fail closed；必须由原Agent重新生成，禁止协调器补造。"
+  }
+}
