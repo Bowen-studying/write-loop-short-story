@@ -1,0 +1,44 @@
+{
+  "phase": 1,
+  "gate_passed": true,
+  "repair_rounds": 1,
+  "deterministic_tests": "passed",
+  "test_agents": [
+    {
+      "instance": "/root/phase1_test_functional",
+      "isolation": "fresh_instance_read_only",
+      "verdict": "PASS",
+      "failures": 0,
+      "not_tested": 0
+    },
+    {
+      "instance": "/root/phase1_test_adversarial",
+      "isolation": "fresh_instance_read_only",
+      "verdict": "PASS_PHASE_SLICE",
+      "failures": 0,
+      "not_tested": [
+        "copyedit动态爬坡未由该Agent重复执行；已由functional Agent执行终校退步回退",
+        "quality_ready不是当前状态模型中的合法状态",
+        "真实创作盲测属于阶段四"
+      ]
+    }
+  ],
+  "coordinator_adjudication": {
+    "conflict": false,
+    "reason": "两个Agent对已执行行为均无失败；对抗Agent的NOT_TESTED由功能Agent覆盖或不属于本阶段/当前状态模型。未把NOT_TESTED改写为该Agent的PASS。"
+  },
+  "requirements": {
+    "P1-E01_to_E05": "passed",
+    "P1-Q01_to_Q04": "passed",
+    "P1-O01_to_O05": "passed",
+    "T06_to_T10": "passed_on_fresh_projects",
+    "N05_to_N07": "passed_on_fresh_projects",
+    "migration": "passed_on_manifest_backed_project"
+  },
+  "known_limits": [
+    "测试报告中的旧项目不含manifest和claim契约v2，当前validate project会按设计拒绝；无法在不伪造原始来源的前提下自动升级。",
+    "真实用户数据和跨模型验证不属于阶段一。"
+  ],
+  "blocking_defects": [],
+  "high_defects": []
+}

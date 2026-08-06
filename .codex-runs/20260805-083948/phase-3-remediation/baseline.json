@@ -1,0 +1,11 @@
+{
+  "branch": "codex/fix-redteam-findings",
+  "base_commit": "b5facd0e6220703c28debf0caea3262abfdd5c07",
+  "prior_phase_3_gate": "../20260803-132528/phase-3/gate.json",
+  "repair_round_budget": 2,
+  "worktree_was_dirty": true,
+  "known_blockers": [
+    "cold-reader issue_scan constraint was hidden from public contract",
+    "JSON reader rejected Windows PowerShell UTF-8 BOM"
+  ]
+}

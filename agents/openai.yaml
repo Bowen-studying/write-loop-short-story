@@ -1,4 +1,4 @@
 interface:
-  display_name: "多 Loop 网络短篇创作"
-  short_description: "用单一正文 Agent、连续性校验和盲审创作中文网络短篇"
-  default_prompt: "使用 $loop-short-story 创作一篇1000–3000字中文网络短篇，让单一正文 Agent 完成全文，通过多 Loop 架构、替代解释测试、连续性台账和受限上下文盲审完成定稿。"
+  display_name: "Loop短篇小说创作"
+  short_description: "用证据化SOP、单一全文作者和双阶段质量爬坡创作短篇"
+  default_prompt: "使用 $loop-short-story 创建可由其他Agent无旧对话继续的中文短篇项目，并按证据化SOP完成写作、审稿、终校和发布。"

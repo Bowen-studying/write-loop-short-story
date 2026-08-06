@@ -1,0 +1,25 @@
+{
+  "phase": "phase-3-remediation",
+  "status": "passed",
+  "rounds_used": 1,
+  "max_rounds": 2,
+  "supersedes": ".codex-runs/20260803-132528/phase-3/gate.json",
+  "requirements": {
+    "public_cold_reader_contract": "passed",
+    "immutable_task_snapshot_binding": "passed",
+    "windows_utf8_bom_json": "passed",
+    "raw_evidence_hash_preservation": "passed",
+    "fresh_agent_handoff": "passed",
+    "portability_adversarial": "passed",
+    "deterministic_regression": "passed",
+    "skill_utf8_validation": "passed",
+    "windows_chinese_space_path": "passed"
+  },
+  "test_agents": [
+    {"instance_id": "phase3-remedy-handoff", "role": "fresh-handoff", "verdict": "pass", "report": "test-agent-handoff-raw.md"},
+    {"instance_id": "PORT-P3-20260805-01", "role": "portability-adversarial", "verdict": "pass", "report": "test-agent-portability-raw.md"}
+  ],
+  "blockers": [],
+  "next_phase": "phase-4-forward-validation",
+  "external_validation_pending": ["human click-through, completion, sharing, and comment data"]
+}

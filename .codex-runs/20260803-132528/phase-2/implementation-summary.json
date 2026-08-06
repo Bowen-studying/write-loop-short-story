@@ -1,0 +1,35 @@
+{
+  "phase": 2,
+  "title": "提高文学判断可信度",
+  "repair_rounds": 1,
+  "agents": [
+    {
+      "role": "literary-gates",
+      "instance": "/root/literary_gates",
+      "scope": "六项可执行SOP、聚合文学门、冷读门及内容锁前路由",
+      "result": "passed_after_manifest_integration_fix"
+    }
+  ],
+  "changed_files": [
+    "SKILL.md",
+    "references/contracts.md",
+    "references/literary-gates.md",
+    "references/loop-craft.md",
+    "references/orchestration.md",
+    "references/review-rubric.md",
+    "scripts/loop_short_story/evidence.py",
+    "scripts/loop_short_story/integrity.py",
+    "scripts/loop_short_story/literary_gates.py",
+    "scripts/loop_short_story/model.py",
+    "scripts/loop_short_story/workflow.py",
+    "scripts/self_test.py",
+    "scripts/test_literary_gates.py",
+    "scripts/test_quality_routing.py"
+  ],
+  "contracts": {
+    "literary_gate_contract_version": 1,
+    "cold_reader_contract_version": 1,
+    "cold_reader_count": "2-3",
+    "cold_reader_input_scope": ["draft"]
+  }
+}
